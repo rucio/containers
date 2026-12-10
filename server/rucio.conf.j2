@@ -66,7 +66,7 @@ CacheRoot /tmp
  #AB: SSLv3 disable
  SSLProtocol              {{ RUCIO_SSL_PROTOCOL }}
 {% else %}
- SSLProtocol              +TLSv1.2
+ SSLProtocol              +TLSv1.2 +TLSv1.3
 {% endif %}
  #AB: for Security
  SSLCipherSuite           HIGH:!CAMELLIA:!ADH:!aNULL:!eNULL:!EXPORT:!DES:!RC4:!MD5:!PSK:!3DES
